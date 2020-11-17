@@ -72,7 +72,6 @@ O ponto de atenção aqui é para a última coluna desta linha, ela tem um link 
 ação del, que quando for lida pelo código do ínicio da página fará a remoção do produto selecionado da variável carrinho.
 Quando todos os produtos são lidos, o loop encerra e é criada uma última linha contendo o valor total.
 
-
 ![](https://github.com/fabianomoreira/appPHP_SENAC_loja/blob/master/docs/images/carrinho_010.png)
 
 Fechando o código, temos o fim da tabela e a inclusão de um botão que aciona o formulário fazendo o submit.
