@@ -1,4 +1,4 @@
-Para implementação do carrinho de compras trabalhamos com PHP para todo o código de controle. Todas as <B>operações</B> estão
+Para implementação do carrinho de compras trabalhamos com PHP para todo o código de controle. Todas as <B style="color:red;">operações</B> estão
 implementadas na seção PHP da página.
 
 Também temos código PHP implementado na área de HTML. Esse código é responsável pela interação com o banco de dados
